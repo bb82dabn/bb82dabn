@@ -2,9 +2,9 @@
 
 [Portfolio](https://thebrianbouchard.com/) · [Journalism](https://thebrianbouchard.com/journalism) · [Music](https://thebrianbouchard.com/music) · [About me](https://thebrianbouchard.com/about)
 
-I build open-source tools for running TV and radio stations, making music and automating everyday development tasks.
+I’m Brian, a developer with a background in broadcasting, journalism and music. I enjoy building practical software, experimenting with new technology and turning interesting ideas into working projects.
 
-I also like to see what happens when you turn a mouse into a theremin or let a handful of bouncing balls play the drums.
+Most of my work revolves around self-hosted applications, media platforms, developer tools and creative experiments. Occasionally, I build something just to see if I can.
 
 ## On the air
 
