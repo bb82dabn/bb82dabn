@@ -27,6 +27,7 @@ Try these in your browser or grab the VST3 plug-ins for Windows and Linux.
 
 ## Tools for developers
 
+- [BlackBox](https://github.com/bb82dabn/blackbox) lets you rewind a Linux server’s timeline to see which processes, containers and services changed just before an outage.
 - [UI Prompt Foundry](https://github.com/bb82dabn/ui-prompt-foundry) turns layout, typography and accessibility choices into a design brief.
 - [GitPal](https://github.com/bb82dabn/gitpal) helps you review changes and automate Git tasks from the terminal. [GitPal MCP](https://github.com/bb82dabn/gitpal-mcp) connects those tools to a coding assistant.
 
