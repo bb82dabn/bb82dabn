@@ -2,9 +2,9 @@
 
 [Portfolio](https://thebrianbouchard.com/) · [Journalism](https://thebrianbouchard.com/journalism) · [Music](https://thebrianbouchard.com/music) · [About me](https://thebrianbouchard.com/about)
 
-I’m Brian, a reporter and digital content producer at WAGM-TV in northern Maine. I’m also a software developer, a U.S. Army veteran and a singer-songwriter. I record as [Bouchard](https://thebrianbouchard.com/music/discography/american-dream).
+I build open-source tools for running TV and radio stations, making music and automating everyday development tasks.
 
-Sometimes I write code because I have a question about the place I live. How often do drivers in Aroostook County hit an animal? I mapped 33,930 crashes from MaineDOT records and found that **about one in four involved an animal**. [Explore the crash map and the reporting behind it.](https://thebrianbouchard.com/blog/aroostook-county-crash-map)
+I also like to see what happens when you turn a mouse into a theremin or let a handful of bouncing balls play the drums.
 
 ## On the air
 
